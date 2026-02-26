@@ -1,4 +1,3 @@
-# Hotel-Reviews-Sentiment-DistilBERT
 # Global Hospitality Sentiment Analysis
 
 ## Project Overview
